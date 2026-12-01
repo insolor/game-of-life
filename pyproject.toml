@@ -12,7 +12,7 @@ pyxel = "^2.9.9"
 
 [tool.poetry.group.dev.dependencies]
 pytest = "^9.2.0"
-ruff = "^0.17.3"
+ruff = "^0.17.6"
 
 [build-system]
 requires = ["poetry-core"]
