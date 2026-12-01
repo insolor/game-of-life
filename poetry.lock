@@ -88,20 +88,23 @@ dev = ["argcomplete", "asynctest ; python_version < \"3.11\"", "attrs (>=23.1)",
 
 [[package]]
 name = "pyxel"
-version = "2.9.9"
+version = "3.0.4"
 description = "A retro game engine for Python"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "pyxel-2.9.9-cp311-abi3-macosx_10_13_x86_64.whl", hash = "sha256:1cd599ce3a7c3f966f496aeb60ca16324403daf1eadfae0f0cd697eb79670b1f"},
-    {file = "pyxel-2.9.9-cp311-abi3-macosx_11_0_arm64.whl", hash = "sha256:fdd3eaa6cf8efc850a70691679566cc8ef33305a80f03ab3a6f57b4905cbe8ed"},
-    {file = "pyxel-2.9.9-cp311-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:2a8c896dd8854eede7992c22878903333a69b6acfabb874f8aefbdee519c2ca1"},
-    {file = "pyxel-2.9.9-cp311-abi3-manylinux_2_28_armv7l.whl", hash = "sha256:0842b47d825d4efc12c6c87ea36f5962a9534da4f87c8511f15a0a665e873f59"},
-    {file = "pyxel-2.9.9-cp311-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:f63ef27bc2e92f085691c694a28ec774ba8b668bdf9c608fbaa9aae5c9d82518"},
-    {file = "pyxel-2.9.9-cp311-abi3-win32.whl", hash = "sha256:518ae3d0bc3c4853fad830e0850cbebe22f39994f106bb1829260aabfa816618"},
-    {file = "pyxel-2.9.9-cp311-abi3-win_amd64.whl", hash = "sha256:1a88a08c7bf06edcb8750b276fc13069d1fdbc6b999c455f4001500420406d17"},
+    {file = "pyxel-3.0.4-cp311-abi3-macosx_10_13_x86_64.whl", hash = "sha256:40fe3e16fe3e2e6b274b9ab4094934e71e74d8badb097dc3e78a0955ee321af2"},
+    {file = "pyxel-3.0.4-cp311-abi3-macosx_11_0_arm64.whl", hash = "sha256:e2937f2fc61d635fb81869651e234d8ec054c0fe2d61f3c7cfdd034e27e37ef1"},
+    {file = "pyxel-3.0.4-cp311-abi3-manylinux_2_28_aarch64.whl", hash = "sha256:f3b3612c079682890301294a8e34d157b7d80e87ad17a92630dde626de09fdd5"},
+    {file = "pyxel-3.0.4-cp311-abi3-manylinux_2_28_armv7l.whl", hash = "sha256:9e5cb278a274451ffafca9ded50c4998fcf3a21019fa81eea76237bab893a5f1"},
+    {file = "pyxel-3.0.4-cp311-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:ebcfda6f4b498844a04efc6257c877a566e542de7f3ed30d6f721d18555e3423"},
+    {file = "pyxel-3.0.4-cp311-abi3-win32.whl", hash = "sha256:9f5a418a859cf5706280d5ef7572516dc4d49a9f04e91f89bf6e21904b14641b"},
+    {file = "pyxel-3.0.4-cp311-abi3-win_amd64.whl", hash = "sha256:45eba0c62adb3ee5c2792461c3ff481a8c48f654757d21657227983405bca122"},
 ]
+
+[package.extras]
+app2exe = ["pyinstaller (>=6.22,<7)"]
 
 [[package]]
 name = "ruff"
@@ -134,4 +137,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.12"
-content-hash = "9bf603276c7870964bcff00b7f55976376748a076e5047b967c8bf8a2bd079d0"
+content-hash = "a31e0f0947ef7347aa30ff417900dd2369b8ebfdac5c2ac3e5278cea6d8884b6"
